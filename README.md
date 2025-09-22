@@ -166,8 +166,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Team
 
-- **Joshita Bhaviripudi** - Project Lead & Full Stack Developer
-- **Karthikeya Nandireddy** - Backend Development
+- **Karthikeya Nandireddy** - Project Lead & Full Stack Developer
+- **Joshita Bhaviripudi** - Backend Development
 - **Lokesh Kumar** - Frontend Development
 
 ## 📞 Contact
